@@ -21689,6 +21689,23 @@
     },
     {
       "categories" : [
+        "audio",
+        "music"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/notaaryansh/velvet/main/Assets/icon-256.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://notaaryansh.github.io/velvet/",
+      "repo_url" : "https://github.com/notaaryansh/velvet",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/notaaryansh/velvet/main/Assets/screenshot.png"
+      ],
+      "short_description" : "Unofficial YouTube Music client built with SwiftUI; browses through YouTube Music's API and plays through YouTube's own player.",
+      "title" : "Velvet"
+    },
+    {
+      "categories" : [
         "security"
       ],
       "icon_url" : "",
